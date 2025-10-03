@@ -14,6 +14,7 @@ public interface ExampleConfig extends Config
 	)
 	default String greeting()
 	{
+		int i = 5;
 		return "Hello";
 	}
 }
